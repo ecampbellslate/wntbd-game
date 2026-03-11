@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="What Next: TBD — The Game. A week in the life of a podcast producer.">
+  <title>What Next: TBD — The Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game-root" class="screen-title">
+
+    <header id="game-header">
+      <div id="header-top">
+        <span id="header-title">WHAT NEXT: TBD</span>
+        <span id="header-day"></span>
+      </div>
+      <div id="stat-hud">
+        <div class="hud-stat">
+          <span class="hud-label">EP.QUAL</span>
+          <div class="hud-bar">
+            <div class="hud-bar-fill hud-fill--quality" id="bar-episodeQuality"></div>
+          </div>
+        </div>
+        <div class="hud-stat">
+          <span class="hud-label">TRUST</span>
+          <div class="hud-bar">
+            <div class="hud-bar-fill hud-fill--trust" id="bar-audienceTrust"></div>
+          </div>
+        </div>
+        <div class="hud-stat">
+          <span class="hud-label">SPONSOR</span>
+          <div class="hud-bar">
+            <div class="hud-bar-fill hud-fill--sponsor" id="bar-sponsorSat"></div>
+          </div>
+        </div>
+        <div class="hud-stat">
+          <span class="hud-label">STRESS</span>
+          <div class="hud-bar">
+            <div class="hud-bar-fill hud-fill--stress" id="bar-stress"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="screen-content" role="main" tabindex="-1">
+      <!-- Rendered by ui.js -->
+    </main>
+
+  </div>
+
+  <script src="js/content.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/engine.js"></script>
+</body>
+</html>
